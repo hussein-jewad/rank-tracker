@@ -4,7 +4,10 @@
     "title": "Fight Club",
     "platform": "",
     "cover": "https://image.tmdb.org/t/p/w342/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
-    "tags": [],
+    "tags": [
+      "david finch",
+      "existential"
+    ],
     "notes": "",
     "year": 1999
   },
