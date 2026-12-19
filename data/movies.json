@@ -16,7 +16,9 @@
     "title": "Rush",
     "platform": "",
     "cover": "https://image.tmdb.org/t/p/w342/yqR7mzBKCv1ih6F2cXa0I8vFh3v.jpg",
-    "tags": [],
+    "tags": [
+      "f1"
+    ],
     "notes": "",
     "year": 2013
   },
