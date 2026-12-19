@@ -27,7 +27,9 @@
     "title": "Alien",
     "platform": "",
     "cover": "https://image.tmdb.org/t/p/w342/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
-    "tags": [],
+    "tags": [
+      "horror"
+    ],
     "notes": "",
     "year": 1979
   },
