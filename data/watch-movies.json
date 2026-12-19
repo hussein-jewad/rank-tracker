@@ -1,11 +1,15 @@
 [
   {
     "id": "i_1794182640729_4cfndf",
-    "title": "the game",
+    "title": "The game",
     "platform": "",
     "cover": "https://image.tmdb.org/t/p/w342/4UOa079915QjiTA2u5hT2yKVgUu.jpg",
-    "tags": [],
-    "notes": ""
+    "tags": [
+      "fincher",
+      "twist"
+    ],
+    "notes": "",
+    "year": 2014
   },
   {
     "id": "i_1794182640729_56ku0l",
