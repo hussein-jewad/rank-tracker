@@ -177,7 +177,9 @@
     "title": "The Wolf of Wall Street",
     "platform": "",
     "cover": "https://image.tmdb.org/t/p/w342/kW9LmvYHAaS9iA0tHmZVq8hQYoq.jpg",
-    "tags": [],
+    "tags": [
+      "comedy"
+    ],
     "notes": "",
     "year": 2013
   },
