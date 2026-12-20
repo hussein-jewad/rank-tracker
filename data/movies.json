@@ -186,8 +186,11 @@
     "title": "The Equalizer",
     "platform": "",
     "cover": "https://image.tmdb.org/t/p/w342/9u4yW7yPA0BQ2pv9XwiNzItwvp8.jpg",
-    "tags": [],
-    "notes": ""
+    "tags": [
+      "killer"
+    ],
+    "notes": "",
+    "year": null
   },
   {
     "id": "i_1794182401329_11rg3b",
