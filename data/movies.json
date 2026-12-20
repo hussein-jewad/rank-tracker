@@ -121,8 +121,11 @@
     "title": "Shawshank Redemption",
     "platform": "",
     "cover": "https://image.tmdb.org/t/p/w342/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
-    "tags": [],
-    "notes": ""
+    "tags": [
+      "prison"
+    ],
+    "notes": "",
+    "year": 1994
   },
   {
     "id": "i_1794182401329_zpv3vp",
