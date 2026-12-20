@@ -222,8 +222,12 @@
     "title": "War Dogs",
     "platform": "",
     "cover": "https://image.tmdb.org/t/p/w342/mDcPRjZC1bb6LavFU3gwsWdVfCM.jpg",
-    "tags": [],
-    "notes": ""
+    "tags": [
+      "war",
+      "comedy"
+    ],
+    "notes": "",
+    "year": 2016
   },
   {
     "id": "i_1794182401329_r5i2td",
