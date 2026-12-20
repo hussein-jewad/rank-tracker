@@ -110,8 +110,11 @@
     "title": "Dark Knight",
     "platform": "",
     "cover": "https://image.tmdb.org/t/p/w342/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
-    "tags": [],
-    "notes": ""
+    "tags": [
+      "batman"
+    ],
+    "notes": "",
+    "year": 2008
   },
   {
     "id": "i_1794182401329_9mt1cw",
