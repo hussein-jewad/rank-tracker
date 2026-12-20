@@ -75,8 +75,11 @@
     "title": "Saving Private Ryan",
     "platform": "",
     "cover": "https://image.tmdb.org/t/p/w342/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg",
-    "tags": [],
-    "notes": ""
+    "tags": [
+      "war"
+    ],
+    "notes": "",
+    "year": 1998
   },
   {
     "id": "i_1794182401329_betgf3",
