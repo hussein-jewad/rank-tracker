@@ -209,8 +209,12 @@
     "title": "Godfather",
     "platform": "",
     "cover": "https://image.tmdb.org/t/p/w342/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
-    "tags": [],
-    "notes": ""
+    "tags": [
+      "old",
+      "mafia"
+    ],
+    "notes": "",
+    "year": 1972
   },
   {
     "id": "i_1794182401329_94crvw",
