@@ -86,8 +86,11 @@
     "title": "Gladiator",
     "platform": "",
     "cover": "https://image.tmdb.org/t/p/w342/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg",
-    "tags": [],
-    "notes": ""
+    "tags": [
+      "history"
+    ],
+    "notes": "",
+    "year": 2000
   },
   {
     "id": "i_1794182640729_4cfndf",
