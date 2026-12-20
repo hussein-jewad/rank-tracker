@@ -52,8 +52,12 @@
     "title": "Shutter Island",
     "platform": "",
     "cover": "https://image.tmdb.org/t/p/w342/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg",
-    "tags": [],
-    "notes": ""
+    "tags": [
+      "existensial",
+      "twist"
+    ],
+    "notes": "",
+    "year": 2010
   },
   {
     "id": "i_1794182401329_hq7y8q",
