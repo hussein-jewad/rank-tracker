@@ -198,8 +198,11 @@
     "title": "Hacksaw Ridge",
     "platform": "",
     "cover": "https://image.tmdb.org/t/p/w342/fnOMP6mjmOmZwmlC1n0K7ivrzt1.jpg",
-    "tags": [],
-    "notes": ""
+    "tags": [
+      "war"
+    ],
+    "notes": "",
+    "year": 2016
   },
   {
     "id": "i_1794182401329_tqg7tm",
