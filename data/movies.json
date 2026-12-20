@@ -64,8 +64,11 @@
     "title": "Maze Runner",
     "platform": "",
     "cover": "https://image.tmdb.org/t/p/w342/ode14q7WtDugFDp78fo9lCsmay9.jpg",
-    "tags": [],
-    "notes": ""
+    "tags": [
+      "mystery"
+    ],
+    "notes": "",
+    "year": 2014
   },
   {
     "id": "i_1794182401329_hlvgx9",
