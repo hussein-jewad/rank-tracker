@@ -155,8 +155,11 @@
     "title": "the pianist",
     "platform": "",
     "cover": "https://image.tmdb.org/t/p/w342/2hFvxCCWrTmCYwfy7yum0GKRi3Y.jpg",
-    "tags": [],
-    "notes": ""
+    "tags": [
+      "war"
+    ],
+    "notes": "",
+    "year": 2002
   },
   {
     "id": "i_1797774767244_zbj6i3",
