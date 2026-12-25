@@ -4,8 +4,11 @@
     "title": "The Silence of the Lambs",
     "platform": "",
     "cover": "https://image.tmdb.org/t/p/w342/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg",
-    "tags": [],
-    "notes": ""
+    "tags": [
+      "killer"
+    ],
+    "notes": "",
+    "year": 1991
   },
   {
     "id": "i_1794182640729_bih67c",
